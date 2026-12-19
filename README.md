@@ -1,89 +1,28 @@
-# Hi 👋, I'm Adil Ali
+![Adil Ali — AI/ML Engineer | Python Developer](assets/adil-ali.webp)
 
-## 🤖 AI & Python Developer | Building Real-World AI Applications
+I'm a sixth-semester Computer Science student at the University of Lahore, Pakistan. Seeing AI become part of everyday software made me curious about how the models behind it work.
 
-I'm an aspiring **AI Developer** from **Pakistan** passionate about building practical AI applications using **Python**, **Streamlit**, and **Google Gemini AI**.
+When I work on a Python project, I like to start with a simple question. For GridCast, could a model forecast tomorrow’s electricity demand more accurately than last week’s readings?
 
-🚀 My goal is to become a professional AI Engineer and Freelance AI Developer by building real-world projects and continuously improving my skills.
+## Selected projects
 
----
+**[GridCast](https://github.com/adilali48/daily-projects/tree/main/2026-12-20-gridcast)** · [Live demo](https://gridcast.adil-ali-1037.chatgpt.site)  
+I trained gradient boosting models to forecast electricity demand 24 hours ahead. On simulated data, the model reduced average error by 4.8% compared with using the same hour last week.
 
-## 🚀 About Me
+**[Order Radar](https://github.com/adilali48/daily-projects/tree/main/2026-12-20-order-radar)**  
+I compared three ways to rank 6,000 simulated orders for review. With a limit of 300 reviews, boosted trees caught as many flagged orders as the more complex ensemble.
 
-* 🔭 Currently building **AI Applications**
-* 🌱 Learning **Machine Learning, LangChain & RAG**
-* 💻 Passionate about **Python, AI & Automation**
-* 🎯 Goal: Become a Professional AI Engineer
-* 📫 Email: **[aliadilrajper11@gmail.com](mailto:aliadilrajper11@gmail.com)**
+**[AI Resume Analyzer Pro](https://github.com/adilali48/AI-Resume-Analyzer-Pro)**  
+A Streamlit app that compares a résumé with a job description, highlights missing skills and suggests interview questions.
 
----
+## What I work with
 
-## 🛠️ Tech Stack
+- **Languages** · Python, C++, SQL
+- **Data and ML** · NumPy, pandas, scikit-learn, TensorFlow, PyTorch
+- **Applications** · FastAPI, Docker, LangChain, retrieval-augmented generation (RAG), NLP and computer vision
 
-### Programming Languages
+## Get in touch
 
-* Python
-* C++
-* SQL
+I'm open to internships, remote roles with international teams and freelance projects.
 
-### AI & Machine Learning
-
-* Google Gemini API
-* Prompt Engineering
-* Machine Learning (Learning)
-* LangChain (Learning)
-* RAG (Learning)
-
-### Frameworks & Libraries
-
-* Streamlit
-* Python-dotenv
-* PyPDF
-* YouTube Transcript API
-
-### Tools
-
-* Git
-* GitHub
-* VS Code
-
----
-
-## 📂 Featured Projects
-
-* 🤖 Gemini AI Chatbot
-* 📄 AI Resume Analyzer
-* 📧 AI Email Generator
-* 📚 AI PDF Chatbot
-* 🎥 AI YouTube Summarizer
-* 🧮 Python Calculator
-* 💬 AI Chatbot
-* 📱 WhatsApp Automation
-
----
-
-## 📈 Current Goals
-
-* Build 20+ AI Projects
-* Learn LangChain & RAG
-* Create AI SaaS Applications
-* Start Freelancing on Fiverr & Upwork
-
----
-
-## 📫 Connect With Me
-
-* 📧 Email: **[aliadilrajper11@gmail.com](mailto:aliadilrajper11@gmail.com)**
-* 💻 GitHub: **https://github.com/adilali48**
-
----
-
-⭐ *Thanks for visiting my profile! Feel free to explore my repositories and follow my AI journey.*
-
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=adilali48&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=adilali48&layout=compact&theme=tokyonight)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=adilali48&theme=tokyonight)
+[rajperadilkhan@gmail.com](mailto:rajperadilkhan@gmail.com) · [LinkedIn](https://www.linkedin.com/in/adil-ali-a28989285/)
